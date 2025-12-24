@@ -1,0 +1,712 @@
+
+--- 2025-12-24T16:43:03.901Z debug
+🪵  Writing logs to "/home/user/.config/.wrangler/logs/wrangler-2025-12-24_16-43-03_753.log"
+---
+
+--- 2025-12-24T16:43:03.900Z debug
+Metrics dispatcher: Posting data {"deviceId":"6b7b4185-2ad6-4a3b-9b16-7a52bcc02230","event":"wrangler command started","timestamp":1766594583900,"properties":{"amplitude_session_id":1766594583893,"amplitude_event_id":0,"wranglerVersion":"3.114.16","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Thu May 29 17:08:06 CST 2025","nodeVersion":20,"packageManager":"npm","isFirstUsage":true,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["ip","port"],"argsCombination":"ip, port","command":"wrangler pages dev","args":{}}}
+---
+
+--- 2025-12-24T16:43:03.928Z debug
+.env file not found at ".env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:04.108Z debug
+Metrics dispatcher: Failed to send request: Too Many Requests
+---
+
+--- 2025-12-24T16:43:04.749Z log
+
+ ⛅️ wrangler 3.114.16 (update available 4.54.0)
+-----------------------------------------------
+
+---
+
+--- 2025-12-24T16:43:04.803Z warn
+▲ [WARNING] The version of Wrangler you are using is now out-of-date.
+
+  Please update to the latest version to prevent critical errors.
+  Run `npm install --save-dev wrangler@4` to update to the latest version.
+  After installation, run Wrangler with `npx wrangler`.
+
+
+---
+
+--- 2025-12-24T16:43:04.811Z debug
+No experimental flag store instantiated
+---
+
+--- 2025-12-24T16:43:04.811Z debug
+Attempted to use flag "RESOURCES_PROVISION" which has not been instantiated
+---
+
+--- 2025-12-24T16:43:04.820Z debug
+No experimental flag store instantiated
+---
+
+--- 2025-12-24T16:43:04.820Z debug
+Attempted to use flag "MULTIWORKER" which has not been instantiated
+---
+
+--- 2025-12-24T16:43:04.868Z log
+✨ Compiled Worker successfully
+---
+
+--- 2025-12-24T16:43:04.978Z debug
+.env file not found at ".dev.vars". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:04.978Z log
+Your Worker and resources are simulated locally via Miniflare. For more information, see: https://developers.cloudflare.com/workers/testing/local-development.
+
+---
+
+--- 2025-12-24T16:43:04.979Z log
+Your worker has access to the following bindings:
+- KV Namespaces:
+  - KV: your-kv-preview-id [simulated locally]
+---
+
+--- 2025-12-24T16:43:04.992Z debug
+Metrics dispatcher: Posting data {"deviceId":"6b7b4185-2ad6-4a3b-9b16-7a52bcc02230","event":"run pages dev","timestamp":1766594584992,"properties":{"category":"Workers","wranglerVersion":"3.114.16","os":"linux:x64"}}
+---
+
+--- 2025-12-24T16:43:05.028Z debug
+Metrics dispatcher: Failed to send request: Too Many Requests
+---
+
+--- 2025-12-24T16:43:05.040Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-12-24T16:43:05.040Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-12-24T16:43:05.041Z log
+⎔ Starting local server...
+---
+
+--- 2025-12-24T16:43:05.221Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-12-24T16:43:05.253Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"42475"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"38159","pathname":"/core:user:webapp"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"e65cb405-3647-4fc0-ade4-d839e496c9de"},"liveReload":false,"proxyLogsToController":false,"internalDurableObjects":[],"entrypointAddresses":{"default":{"host":"127.0.0.1","port":38795}}}}
+---
+
+--- 2025-12-24T16:43:05.254Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-12-24T16:43:05.264Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000001, result: {} }
+---
+
+--- 2025-12-24T16:43:05.266Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 259383233,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '528173912615243210.-2947237904997839303'
+    }
+  }
+}
+---
+
+--- 2025-12-24T16:43:05.267Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/user/webapp/.wrangler/tmp/dev-3oYeuO/ijz4ghgahn.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 1855,
+    endColumn: 77,
+    executionContextId: 259383233,
+    hash: '14b94034654c703a45fa58f4e694b14d62003deb0c758b8fac0499811300bd9b',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'ijz4ghgahn.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 72683,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'ijz4ghgahn.js'
+  }
+}
+---
+
+--- 2025-12-24T16:43:05.269Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:38159/core:user:webapp
+---
+
+--- 2025-12-24T16:43:05.270Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-12-24T16:43:05.272Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-12-24T16:43:05.273Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000001}
+---
+
+--- 2025-12-24T16:43:05.274Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000002}
+---
+
+--- 2025-12-24T16:43:05.275Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000003}
+---
+
+--- 2025-12-24T16:43:05.276Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000002,
+  result: { debuggerId: '-3554886682751968079.-5417416531838263616' }
+}
+---
+
+--- 2025-12-24T16:43:05.277Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000003, method: 'Network.enable', result: {} }
+---
+
+--- 2025-12-24T16:43:08.709Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '0',
+    loaderId: '',
+    request: {
+      url: 'http://3000-i8ppu652vmzdjyxr6z2pv-cbeee0f9.sandbox.novita.ai/static/app.js',
+      method: 'GET',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 299.1,
+    wallTime: 1766594588.685,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-12-24T16:43:08.711Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '0',
+    timestamp: 299.115,
+    type: 'Script',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/javascript',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-12-24T16:43:08.716Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 299.115,
+    dataLength: 3694,
+    encodedDataLength: 3694
+  }
+}
+---
+
+--- 2025-12-24T16:43:08.718Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 299.115,
+    dataLength: 4096,
+    encodedDataLength: 4096
+  }
+}
+---
+
+--- 2025-12-24T16:43:08.720Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 299.115,
+    dataLength: 2176,
+    encodedDataLength: 2176
+  }
+}
+---
+
+--- 2025-12-24T16:43:08.723Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '0',
+    timestamp: 299.115,
+    encodedDataLength: 9966,
+    cfResponse: {
+      body: 'Ly8gRmFjZWJvb2sgR3JhcGggQVBJIEV4cGxvcmVyIC0gRnJvbnRlbmQgSmF2YVNjcmlwdAoKbGV0IGN1cnJlbnRTZXNzaW9uID0gbnVsbDsKbGV0IHJlcXVlc3RDb3VudCA9IDA7CmxldCByZWNlbnRBY3Rpdml0eSA9IFtdOwoKLy8gSW5pdGlhbGl6ZSB0aGUgYXBwbGljYXRpb24KZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignRE9NQ29udGVudExvYWRlZCcsIGZ1bmN0aW9uKCkgewogICAgY2hlY2tBdXRoU3RhdHVzKCk7CiAgICBzZXR1cEV2ZW50TGlzdGVuZXJzKCk7CiAgICB1cGRhdGVSZXF1ZXN0Q291bnQoKTsKfSk7CgovLyBDaGVjayBhdXRoZW50aWNhdGlvbiBzdGF0dXMKYXN5bmMgZnVuY3Rpb24gY2hlY2tBdXRoU3RhdHVzKCkgewogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL2luZm8nKTsKICAgICAgICBpZiAocmVzcG9uc2UuZGF0YSAmJiByZXNwb25zZS5kYXRhLmlkKSB7CiAgICAgICAgICAgIGN1cnJlbnRTZXNzaW9uID0gcmVzcG9uc2UuZGF0YTsKICAgICAgICAgICAgdXBkYXRlVUlBdXRoZW50aWNhdGVkKCk7CiAgICAgICAgfQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBjdXJyZW50U2Vzc2lvbiA9IG51bGw7CiAgICAgICAgdXBkYXRlVUlOb3RBdXRoZW50aWNhdGVkKCk7CiAgICB9Cn0KCi8vIFNldHVwIGV2ZW50IGxpc3RlbmVycwpmdW5jdGlvbiBzZXR1cEV2ZW50TGlzdGVuZXJzKCkgewogICAgY29uc3QgZmJMb2dpbkJ0biA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdmYkxvZ2luQnRuJyk7CiAgICBjb25zdCBsb2dvdXRCdG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbG9nb3V0QnRuJyk7CiAgICAKICAgIGlmIChmYkxvZ2luQnRuKSB7CiAgICAgICAgZmJMb2dpbkJ0bi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsICgpID0+IHsKICAgICAgICAgICAgd2luZG93LmxvY2F0aW9uLmhyZWYgPSAnL2FwaS9hdXRoL2ZhY2Vib29rJzsKICAgICAgICB9KTsKICAgIH0KICAgIAogICAgaWYgKGxvZ291dEJ0bikgewogICAgICAgIGxvZ291dEJ0bi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIGxvZ291dCk7CiAgICB9Cn0KCi8vIFVwZGF0ZSBVSSBmb3IgYXV0aGVudGljYXRlZCB1c2VyCmZ1bmN0aW9uIHVwZGF0ZVVJQXV0aGVudGljYXRlZCgpIHsKICAgIGNvbnN0IGxvZ2luU2VjdGlvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsb2dpblNlY3Rpb24nKTsKICAgIGNvbnN0IHVzZXJJbmZvID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJJbmZvJyk7CiAgICBjb25zdCBhdXRoU3RhdHVzID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2F1dGhTdGF0dXMnKTsKICAgIAogICAgaWYgKGxvZ2luU2VjdGlvbikgbG9naW5TZWN0aW9uLmNsYXNzTGlzdC5hZGQoJ2hpZGRlbicpOwogICAgaWYgKHVzZXJJbmZvKSB1c2VySW5mby5jbGFzc0xpc3QucmVtb3ZlKCdoaWRkZW4nKTsKICAgIGlmIChhdXRoU3RhdHVzKSB7CiAgICAgICAgYXV0aFN0YXR1cy5pbm5lckhUTUwgPSAnPHNwYW4gY2xhc3M9InRleHQtZ3JlZW4tNjAwIj48aSBjbGFzcz0iZmFzIGZhLWNoZWNrLWNpcmNsZSBtci0xIj48L2k+Q29ubmVjdGVkPC9zcGFuPic7CiAgICB9CiAgICAKICAgIC8vIFVwZGF0ZSB1c2VyIGluZm8KICAgIGlmIChjdXJyZW50U2Vzc2lvbikgewogICAgICAgIGNvbnN0IHVzZXJOYW1lID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJOYW1lJyk7CiAgICAgICAgY29uc3QgdXNlcklkID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJJZCcpOwogICAgICAgIGNvbnN0IHVzZXJBdmF0YXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndXNlckF2YXRhcicpOwogICAgICAgIAogICAgICAgIGlmICh1c2VyTmFtZSkgdXNlck5hbWUudGV4dENvbnRlbnQgPSBjdXJyZW50U2Vzc2lvbi5uYW1lOwogICAgICAgIGlmICh1c2VySWQpIHVzZXJJZC50ZXh0Q29udGVudCA9IGBJRDogJHtjdXJyZW50U2Vzc2lvbi5pZH1gOwogICAgICAgIGlmICh1c2VyQXZhdGFyICYmIGN1cnJlbnRTZXNzaW9uLnBpY3R1cmUpIHsKICAgICAgICAgICAgdXNlckF2YXRhci5zcmMgPSBjdXJyZW50U2Vzc2lvbi5waWN0dXJlLmRhdGEudXJsOwogICAgICAgIH0KICAgIH0KICAgIAogICAgLy8gRW5hYmxlIEFQSSBidXR0b25zCiAgICBjb25zdCBhcGlCdXR0b25zID0gWydnZXRVc2VyQnRuJywgJ2dldFBvc3RzQnRuJywgJ2dldFBob3Rvc0J0bicsICdnZXRGcmllbmRzQnRuJywgJ2N1c3RvbUNhbGxCdG4nXTsKICAgIGFwaUJ1dHRvbnMuZm9yRWFjaChpZCA9PiB7CiAgICAgICAgY29uc3QgYnRuID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoaWQpOwogICAgICAgIGlmIChidG4pIGJ0bi5kaXNhYmxlZCA9IGZhbHNlOwogICAgfSk7CiAgICAKICAgIHVwZGF0ZVRva2VuU3RhdHVzKCdBY3RpdmUnKTsKfQoKLy8gVXBkYXRlIFVJIGZvciBub24tYXV0aGVudGljYXRlZCB1c2VyCmZ1bmN0aW9uIHVwZGF0ZVVJTm90QXV0aGVudGljYXRlZCgpIHsKICAgIGNvbnN0IGxvZ2luU2VjdGlvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsb2dpblNlY3Rpb24nKTsKICAgIGNvbnN0IHVzZXJJbmZvID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJJbmZvJyk7CiAgICBjb25zdCBhdXRoU3RhdHVzID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2F1dGhTdGF0dXMnKTsKICAgIAogICAgaWYgKGxvZ2luU2VjdGlvbikgbG9naW5TZWN0aW9uLmNsYXNzTGlzdC5yZW1vdmUoJ2hpZGRlbicpOwogICAgaWYgKHVzZXJJbmZvKSB1c2VySW5mby5jbGFzc0xpc3QuYWRkKCdoaWRkZW4nKTsKICAgIGlmIChhdXRoU3RhdHVzKSB7CiAgICAgICAgYXV0aFN0YXR1cy5pbm5lckhUTUwgPSAnPHNwYW4gY2xhc3M9InRleHQtZ3JheS01MDAiPk5vdCBhdXRoZW50aWNhdGVkPC9zcGFuPic7CiAgICB9CiAgICAKICAgIC8vIERpc2FibGUgQVBJIGJ1dHRvbnMKICAgIGNvbnN0IGFwaUJ1dHRvbnMgPSBbJ2dldFVzZXJCdG4nLCAnZ2V0UG9zdHNCdG4nLCAnZ2V0UGhvdG9zQnRuJywgJ2dldEZyaWVuZHNCdG4nLCAnY3VzdG9tQ2FsbEJ0biddOwogICAgYXBpQnV0dG9ucy5mb3JFYWNoKGlkID0+IHsKICAgICAgICBjb25zdCBidG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChpZCk7CiAgICAgICAgaWYgKGJ0bikgYnRuLmRpc2FibGVkID0gdHJ1ZTsKICAgIH0pOwogICAgCiAgICB1cGRhdGVUb2tlblN0YXR1cygnVW5rbm93bicpOwp9CgovLyBMb2dvdXQgZnVuY3Rpb24KYXN5bmMgZnVuY3Rpb24gbG9nb3V0KCkgewogICAgdHJ5IHsKICAgICAgICBhd2FpdCBheGlvcy5wb3N0KCcvYXBpL2xvZ291dCcpOwogICAgICAgIGRvY3VtZW50LmNvb2tpZSA9ICdmYl9zZXNzaW9uPTsgcGF0aD0vOyBleHBpcmVzPVRodSwgMDEgSmFuIDE5NzAgMDA6MDA6MDAgVVRDOyc7CiAgICAgICAgY3VycmVudFNlc3Npb24gPSBudWxsOwogICAgICAgIHVwZGF0ZVVJTm90QXV0aGVudGljYXRlZCgpOwogICAgICAgIGhpZGVSZXNwb25zZSgpOwogICAgICAgIGFkZFJlY2VudEFjdGl2aXR5KCdMb2dnZWQgb3V0IHN1Y2Nlc3NmdWxseScpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBjb25zb2xlLmVycm9yKCdMb2dvdXQgZXJyb3I6JywgZXJyb3IpOwogICAgfQp9CgovLyBBUEkgRnVuY3Rpb25zCmFzeW5jIGZ1bmN0aW9uIGdldFVzZXJJbmZvKCkgewogICAgc2hvd0xvYWRpbmcoJ2dldFVzZXJCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL2luZm8nKTsKICAgICAgICBkaXNwbGF5UmVzcG9uc2UocmVzcG9uc2UuZGF0YSwgJ1VzZXIgSW5mb3JtYXRpb24nKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eSgnRmV0Y2hlZCB1c2VyIGluZm9ybWF0aW9uJyk7CiAgICAgICAgaW5jcmVtZW50UmVxdWVzdENvdW50KCk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgIGhhbmRsZUFQSUVycm9yKGVycm9yLCAnRmFpbGVkIHRvIGZldGNoIHVzZXIgaW5mbycpOwogICAgfSBmaW5hbGx5IHsKICAgICAgICBoaWRlTG9hZGluZygnZ2V0VXNlckJ0bicpOwogICAgfQp9Cgphc3luYyBmdW5jdGlvbiBnZXRVc2VyUG9zdHMoKSB7CiAgICBzaG93TG9hZGluZygnZ2V0UG9zdHNCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL3Bvc3RzJyk7CiAgICAgICAgZGlzcGxheVJlc3BvbnNlKHJlc3BvbnNlLmRhdGEsICdVc2VyIFBvc3RzJyk7CiAgICAgICAgYWRkUmVjZW50QWN0aXZpdHkoJ0ZldGNoZWQgdXNlciBwb3N0cycpOwogICAgICAgIGluY3JlbWVudFJlcXVlc3RDb3VudCgpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBoYW5kbGVBUElFcnJvcihlcnJvciwgJ0ZhaWxlZCB0byBmZXRjaCBwb3N0cycpOwogICAgfSBmaW5hbGx5IHsKICAgICAgICBoaWRlTG9hZGluZygnZ2V0UG9zdHNCdG4nKTsKICAgIH0KfQoKYXN5bmMgZnVuY3Rpb24gZ2V0VXNlclBob3RvcygpIHsKICAgIHNob3dMb2FkaW5nKCdnZXRQaG90b3NCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL3Bob3RvcycpOwogICAgICAgIGRpc3BsYXlSZXNwb25zZShyZXNwb25zZS5kYXRhLCAnVXNlciBQaG90b3MnKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eSgnRmV0Y2hlZCB1c2VyIHBob3RvcycpOwogICAgICAgIGluY3JlbWVudFJlcXVlc3RDb3VudCgpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBoYW5kbGVBUElFcnJvcihlcnJvciwgJ0ZhaWxlZCB0byBmZXRjaCBwaG90b3MnKTsKICAgIH0gZmluYWxseSB7CiAgICAgICAgaGlkZUxvYWRpbmcoJ2dldFBob3Rvc0J0bicpOwogICAgfQp9Cgphc3luYyBmdW5jdGlvbiBnZXRVc2VyRnJpZW5kcygpIHsKICAgIHNob3dMb2FkaW5nKCdnZXRGcmllbmRzQnRuJyk7CiAgICAKICAgIHRyeSB7CiAgICAgICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBheGlvcy5nZXQoJy9hcGkvdXNlci9mcmllbmRzJyk7CiAgICAgICAgZGlzcGxheVJlc3BvbnNlKHJlc3BvbnNlLmRhdGEsICdVc2VyIEZyaWVuZHMnKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eSgnRmV0Y2hlZCB1c2VyIGZyaWVuZHMnKTsKICAgICAgICBpbmNyZW1lbnRSZXF1ZXN0Q291bnQoKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgaGFuZGxlQVBJRXJyb3IoZXJyb3IsICdGYWlsZWQgdG8gZmV0Y2ggZnJpZW5kcycpOwogICAgfSBmaW5hbGx5IHsKICAgICAgICBoaWRlTG9hZGluZygnZ2V0RnJpZW5kc0J0bicpOwogICAgfQp9Cgphc3luYyBmdW5jdGlvbiBtYWtlQ3VzdG9tQ2FsbCgpIHsKICAgIGNvbnN0IGh0dHBNZXRob2QgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnaHR0cE1ldGhvZCcpLnZhbHVlOwogICAgY29uc3QgZW5kcG9pbnQgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYXBpRW5kcG9pbnQnKS52YWx1ZTsKICAgIAogICAgaWYgKCFlbmRwb2ludC50cmltKCkpIHsKICAgICAgICBhbGVydCgnUGxlYXNlIGVudGVyIGFuIEFQSSBlbmRwb2ludCcpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIAogICAgc2hvd0xvYWRpbmcoJ2N1c3RvbUNhbGxCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBsZXQgcmVzcG9uc2U7CiAgICAgICAgY29uc3QgdXJsID0gYC9hcGkvZ3JhcGgke2VuZHBvaW50fWA7CiAgICAgICAgCiAgICAgICAgaWYgKGh0dHBNZXRob2QgPT09ICdHRVQnKSB7CiAgICAgICAgICAgIHJlc3BvbnNlID0gYXdhaXQgYXhpb3MuZ2V0KHVybCk7CiAgICAgICAgfSBlbHNlIGlmIChodHRwTWV0aG9kID09PSAnUE9TVCcpIHsKICAgICAgICAgICAgcmVzcG9uc2UgPSBhd2FpdCBheGlvcy5wb3N0KHVybCwge30pOwogICAgICAgIH0KICAgICAgICAKICAgICAgICBkaXNwbGF5UmVzcG9uc2UocmVzcG9uc2UuZGF0YSwgYEN1c3RvbSBBUEkgQ2FsbDogJHtlbmRwb2ludH1gKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eShgTWFkZSBjdXN0b20gJHtodHRwTWV0aG9kfSBjYWxsIHRvICR7ZW5kcG9pbnR9YCk7CiAgICAgICAgaW5jcmVtZW50UmVxdWVzdENvdW50KCk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgIGhhbmRsZUFQSUVycm9yKGVycm9yLCBgRmFpbGVkIHRvIG1ha2UgY3VzdG9tIGNhbGwgdG8gJHtlbmRwb2ludH1gKTsKICAgIH0gZmluYWxseSB7CiAgICAgICAgaGlkZUxvYWRpbmcoJ2N1c3RvbUNhbGxCdG4nKTsKICAgIH0KfQoKLy8gVUkgSGVscGVyIEZ1bmN0aW9ucwpmdW5jdGlvbiBkaXNwbGF5UmVzcG9uc2UoZGF0YSwgdGl0bGUpIHsKICAgIGNvbnN0IHJlc3BvbnNlQXJlYSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXNwb25zZUFyZWEnKTsKICAgIGNvbnN0IGFwaVJlc3BvbnNlID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2FwaVJlc3BvbnNlJyk7CiAgICAKICAgIGlmIChyZXNwb25zZUFyZWEpIHJlc3BvbnNlQXJlYS5jbGFzc0xpc3QucmVtb3ZlKCdoaWRkZW4nKTsKICAgIGlmIChhcGlSZXNwb25zZSkgewogICAgICAgIGFwaVJlc3BvbnNlLmlubmVySFRNTCA9IGAKICAgICAgICAgICAgPGRpdiBjbGFzcz0iZmxleCBqdXN0aWZ5LWJldHdlZW4gaXRlbXMtY2VudGVyIG1iLTMiPgogICAgICAgICAgICAgICAgPGg0IGNsYXNzPSJmb250LXNlbWlib2xkIHRleHQtZ3JheS04MDAiPiR7dGl0bGV9PC9oND4KICAgICAgICAgICAgICAgIDxidXR0b24gb25jbGljaz0iaGlkZVJlc3BvbnNlKCkiIGNsYXNzPSJ0ZXh0LWdyYXktNTAwIGhvdmVyOnRleHQtZ3JheS03MDAiPgogICAgICAgICAgICAgICAgICAgIDxpIGNsYXNzPSJmYXMgZmEtdGltZXMiPjwvaT4KICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPHByZSBjbGFzcz0idGV4dC1zbSB0ZXh0LWdyYXktNzAwIHdoaXRlc3BhY2UtcHJlLXdyYXAiPiR7SlNPTi5zdHJpbmdpZnkoZGF0YSwgbnVsbCwgMil9PC9wcmU+CiAgICAgICAgYDsKICAgIH0KfQoKZnVuY3Rpb24gaGlkZVJlc3BvbnNlKCkgewogICAgY29uc3QgcmVzcG9uc2VBcmVhID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3BvbnNlQXJlYScpOwogICAgaWYgKHJlc3BvbnNlQXJlYSkgcmVzcG9uc2VBcmVhLmNsYXNzTGlzdC5hZGQoJ2hpZGRlbicpOwp9CgpmdW5jdGlvbiBzaG93TG9hZGluZyhidXR0b25JZCkgewogICAgY29uc3QgYnRuID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoYnV0dG9uSWQpOwogICAgaWYgKGJ0bikgewogICAgICAgIGJ0bi5pbm5lckhUTUwgPSAnPHNwYW4gY2xhc3M9ImxvYWRpbmcgbXItMiI+PC9zcGFuPkxvYWRpbmcuLi4nOwogICAgICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB9Cn0KCmZ1bmN0aW9uIGhpZGVMb2FkaW5nKGJ1dHRvbklkKSB7CiAgICBjb25zdCBidG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChi'... 3288 more characters,
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-12-24T16:43:09.382Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-12-24T16:43:09.382Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-12-24T16:43:09.383Z debug
+No experimental flag store instantiated
+---
+
+--- 2025-12-24T16:43:09.383Z debug
+Attempted to use flag "ASSETS_RPC" which has not been instantiated
+---
+
+--- 2025-12-24T16:43:09.383Z log
+⎔ Reloading local server...
+---
+
+--- 2025-12-24T16:43:09.409Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-12-24T16:43:09.411Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.discardConsoleEntries","id":100000004}
+---
+
+--- 2025-12-24T16:43:09.414Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000004, result: {} }
+---
+
+--- 2025-12-24T16:43:09.449Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET CLOSED 1006 WebSocket disconnected without sending Close frame.
+---
+
+--- 2025-12-24T16:43:09.521Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadComplete","proxyData":{"userWorkerUrl":{"protocol":"http:","hostname":"127.0.0.1","port":"35547"},"userWorkerInspectorUrl":{"protocol":"ws:","hostname":"127.0.0.1","port":"38159","pathname":"/core:user:webapp"},"userWorkerInnerUrlOverrides":{"protocol":"http:"},"headers":{"MF-Proxy-Shared-Secret":"e65cb405-3647-4fc0-ade4-d839e496c9de"},"liveReload":false,"proxyLogsToController":false,"internalDurableObjects":[],"entrypointAddresses":{"default":{"host":"127.0.0.1","port":38795}}}}
+---
+
+--- 2025-12-24T16:43:09.523Z debug
+[InspectorProxyWorker] reconnectRuntimeWebSocket
+---
+
+--- 2025-12-24T16:43:09.524Z debug
+[InspectorProxyWorker] NEW RUNTIME WEBSOCKET http://127.0.0.1:38159/core:user:webapp
+---
+
+--- 2025-12-24T16:43:09.535Z debug
+[InspectorProxyWorker] SEND TO DEVTOOLS {"method":"Runtime.executionContextsCleared"}
+---
+
+--- 2025-12-24T16:43:09.537Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '3',
+    url: 'file:///home/user/webapp/.wrangler/tmp/dev-3oYeuO/ijz4ghgahn.js',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 1855,
+    endColumn: 77,
+    executionContextId: 119816897,
+    hash: '14b94034654c703a45fa58f4e694b14d62003deb0c758b8fac0499811300bd9b',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: 'ijz4ghgahn.js.map',
+    hasSourceURL: true,
+    isModule: true,
+    length: 72683,
+    scriptLanguage: 'JavaScript',
+    embedderName: 'ijz4ghgahn.js'
+  }
+}
+---
+
+--- 2025-12-24T16:43:09.539Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000005, result: {} }
+---
+
+--- 2025-12-24T16:43:09.540Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.executionContextCreated',
+  params: {
+    context: {
+      id: 119816897,
+      origin: '',
+      name: 'Worker',
+      uniqueId: '849921556326706887.-4789147265134316804'
+    }
+  }
+}
+---
+
+--- 2025-12-24T16:43:09.542Z debug
+[InspectorProxyWorker] RUNTIME WEBSOCKET OPENED
+---
+
+--- 2025-12-24T16:43:09.543Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.enable","id":100000005}
+---
+
+--- 2025-12-24T16:43:09.545Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Debugger.enable","id":100000006}
+---
+
+--- 2025-12-24T16:43:09.546Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Network.enable","id":100000007}
+---
+
+--- 2025-12-24T16:43:09.547Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  id: 100000006,
+  result: { debuggerId: '2330693436121553852.88919639091641644' }
+}
+---
+
+--- 2025-12-24T16:43:09.548Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000007, method: 'Network.enable', result: {} }
+---
+
+--- 2025-12-24T16:43:19.527Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000008}
+---
+
+--- 2025-12-24T16:43:19.529Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000008, result: { id: 'f1ed47bd6ff51fb' } }
+---
+
+--- 2025-12-24T16:43:26.423Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.requestWillBeSent',
+  params: {
+    requestId: '0',
+    loaderId: '',
+    request: {
+      url: 'http://3000-i8ppu652vmzdjyxr6z2pv-cbeee0f9.sandbox.novita.ai/static/app.js',
+      method: 'GET',
+      headers: [Object],
+      mixedContentType: 'blockable',
+      initialPriority: 'VeryLow',
+      referrerPolicy: 'unsafe-url',
+      isLinkPreload: false
+    },
+    timestamp: 316.834,
+    wallTime: 1766594606.42,
+    initiator: { type: 'script', stack: [Object], lineNumber: 0 },
+    type: 'Fetch'
+  }
+}
+---
+
+--- 2025-12-24T16:43:26.430Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.responseReceived',
+  params: {
+    requestId: '0',
+    timestamp: 316.842,
+    type: 'Script',
+    response: {
+      status: 200,
+      statusText: 'OK',
+      headers: [Object],
+      mimeType: 'application/javascript',
+      connectionReused: false,
+      connectionId: 0,
+      remotePort: 0,
+      fromDiskCache: false,
+      fromServiceWorker: false,
+      encodedDataLength: 0,
+      protocol: 'http/1.1',
+      securityState: 'unknown'
+    }
+  }
+}
+---
+
+--- 2025-12-24T16:43:26.431Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 316.842,
+    dataLength: 3694,
+    encodedDataLength: 3694
+  }
+}
+---
+
+--- 2025-12-24T16:43:26.434Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 316.843,
+    dataLength: 4096,
+    encodedDataLength: 4096
+  }
+}
+---
+
+--- 2025-12-24T16:43:26.436Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.dataReceived',
+  params: {
+    requestId: '0',
+    timestamp: 316.843,
+    dataLength: 2176,
+    encodedDataLength: 2176
+  }
+}
+---
+
+--- 2025-12-24T16:43:26.437Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Network.loadingFinished',
+  params: {
+    requestId: '0',
+    timestamp: 316.843,
+    encodedDataLength: 9966,
+    cfResponse: {
+      body: 'Ly8gRmFjZWJvb2sgR3JhcGggQVBJIEV4cGxvcmVyIC0gRnJvbnRlbmQgSmF2YVNjcmlwdAoKbGV0IGN1cnJlbnRTZXNzaW9uID0gbnVsbDsKbGV0IHJlcXVlc3RDb3VudCA9IDA7CmxldCByZWNlbnRBY3Rpdml0eSA9IFtdOwoKLy8gSW5pdGlhbGl6ZSB0aGUgYXBwbGljYXRpb24KZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignRE9NQ29udGVudExvYWRlZCcsIGZ1bmN0aW9uKCkgewogICAgY2hlY2tBdXRoU3RhdHVzKCk7CiAgICBzZXR1cEV2ZW50TGlzdGVuZXJzKCk7CiAgICB1cGRhdGVSZXF1ZXN0Q291bnQoKTsKfSk7CgovLyBDaGVjayBhdXRoZW50aWNhdGlvbiBzdGF0dXMKYXN5bmMgZnVuY3Rpb24gY2hlY2tBdXRoU3RhdHVzKCkgewogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL2luZm8nKTsKICAgICAgICBpZiAocmVzcG9uc2UuZGF0YSAmJiByZXNwb25zZS5kYXRhLmlkKSB7CiAgICAgICAgICAgIGN1cnJlbnRTZXNzaW9uID0gcmVzcG9uc2UuZGF0YTsKICAgICAgICAgICAgdXBkYXRlVUlBdXRoZW50aWNhdGVkKCk7CiAgICAgICAgfQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBjdXJyZW50U2Vzc2lvbiA9IG51bGw7CiAgICAgICAgdXBkYXRlVUlOb3RBdXRoZW50aWNhdGVkKCk7CiAgICB9Cn0KCi8vIFNldHVwIGV2ZW50IGxpc3RlbmVycwpmdW5jdGlvbiBzZXR1cEV2ZW50TGlzdGVuZXJzKCkgewogICAgY29uc3QgZmJMb2dpbkJ0biA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdmYkxvZ2luQnRuJyk7CiAgICBjb25zdCBsb2dvdXRCdG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbG9nb3V0QnRuJyk7CiAgICAKICAgIGlmIChmYkxvZ2luQnRuKSB7CiAgICAgICAgZmJMb2dpbkJ0bi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsICgpID0+IHsKICAgICAgICAgICAgd2luZG93LmxvY2F0aW9uLmhyZWYgPSAnL2FwaS9hdXRoL2ZhY2Vib29rJzsKICAgICAgICB9KTsKICAgIH0KICAgIAogICAgaWYgKGxvZ291dEJ0bikgewogICAgICAgIGxvZ291dEJ0bi5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIGxvZ291dCk7CiAgICB9Cn0KCi8vIFVwZGF0ZSBVSSBmb3IgYXV0aGVudGljYXRlZCB1c2VyCmZ1bmN0aW9uIHVwZGF0ZVVJQXV0aGVudGljYXRlZCgpIHsKICAgIGNvbnN0IGxvZ2luU2VjdGlvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsb2dpblNlY3Rpb24nKTsKICAgIGNvbnN0IHVzZXJJbmZvID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJJbmZvJyk7CiAgICBjb25zdCBhdXRoU3RhdHVzID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2F1dGhTdGF0dXMnKTsKICAgIAogICAgaWYgKGxvZ2luU2VjdGlvbikgbG9naW5TZWN0aW9uLmNsYXNzTGlzdC5hZGQoJ2hpZGRlbicpOwogICAgaWYgKHVzZXJJbmZvKSB1c2VySW5mby5jbGFzc0xpc3QucmVtb3ZlKCdoaWRkZW4nKTsKICAgIGlmIChhdXRoU3RhdHVzKSB7CiAgICAgICAgYXV0aFN0YXR1cy5pbm5lckhUTUwgPSAnPHNwYW4gY2xhc3M9InRleHQtZ3JlZW4tNjAwIj48aSBjbGFzcz0iZmFzIGZhLWNoZWNrLWNpcmNsZSBtci0xIj48L2k+Q29ubmVjdGVkPC9zcGFuPic7CiAgICB9CiAgICAKICAgIC8vIFVwZGF0ZSB1c2VyIGluZm8KICAgIGlmIChjdXJyZW50U2Vzc2lvbikgewogICAgICAgIGNvbnN0IHVzZXJOYW1lID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJOYW1lJyk7CiAgICAgICAgY29uc3QgdXNlcklkID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJJZCcpOwogICAgICAgIGNvbnN0IHVzZXJBdmF0YXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndXNlckF2YXRhcicpOwogICAgICAgIAogICAgICAgIGlmICh1c2VyTmFtZSkgdXNlck5hbWUudGV4dENvbnRlbnQgPSBjdXJyZW50U2Vzc2lvbi5uYW1lOwogICAgICAgIGlmICh1c2VySWQpIHVzZXJJZC50ZXh0Q29udGVudCA9IGBJRDogJHtjdXJyZW50U2Vzc2lvbi5pZH1gOwogICAgICAgIGlmICh1c2VyQXZhdGFyICYmIGN1cnJlbnRTZXNzaW9uLnBpY3R1cmUpIHsKICAgICAgICAgICAgdXNlckF2YXRhci5zcmMgPSBjdXJyZW50U2Vzc2lvbi5waWN0dXJlLmRhdGEudXJsOwogICAgICAgIH0KICAgIH0KICAgIAogICAgLy8gRW5hYmxlIEFQSSBidXR0b25zCiAgICBjb25zdCBhcGlCdXR0b25zID0gWydnZXRVc2VyQnRuJywgJ2dldFBvc3RzQnRuJywgJ2dldFBob3Rvc0J0bicsICdnZXRGcmllbmRzQnRuJywgJ2N1c3RvbUNhbGxCdG4nXTsKICAgIGFwaUJ1dHRvbnMuZm9yRWFjaChpZCA9PiB7CiAgICAgICAgY29uc3QgYnRuID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoaWQpOwogICAgICAgIGlmIChidG4pIGJ0bi5kaXNhYmxlZCA9IGZhbHNlOwogICAgfSk7CiAgICAKICAgIHVwZGF0ZVRva2VuU3RhdHVzKCdBY3RpdmUnKTsKfQoKLy8gVXBkYXRlIFVJIGZvciBub24tYXV0aGVudGljYXRlZCB1c2VyCmZ1bmN0aW9uIHVwZGF0ZVVJTm90QXV0aGVudGljYXRlZCgpIHsKICAgIGNvbnN0IGxvZ2luU2VjdGlvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsb2dpblNlY3Rpb24nKTsKICAgIGNvbnN0IHVzZXJJbmZvID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3VzZXJJbmZvJyk7CiAgICBjb25zdCBhdXRoU3RhdHVzID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2F1dGhTdGF0dXMnKTsKICAgIAogICAgaWYgKGxvZ2luU2VjdGlvbikgbG9naW5TZWN0aW9uLmNsYXNzTGlzdC5yZW1vdmUoJ2hpZGRlbicpOwogICAgaWYgKHVzZXJJbmZvKSB1c2VySW5mby5jbGFzc0xpc3QuYWRkKCdoaWRkZW4nKTsKICAgIGlmIChhdXRoU3RhdHVzKSB7CiAgICAgICAgYXV0aFN0YXR1cy5pbm5lckhUTUwgPSAnPHNwYW4gY2xhc3M9InRleHQtZ3JheS01MDAiPk5vdCBhdXRoZW50aWNhdGVkPC9zcGFuPic7CiAgICB9CiAgICAKICAgIC8vIERpc2FibGUgQVBJIGJ1dHRvbnMKICAgIGNvbnN0IGFwaUJ1dHRvbnMgPSBbJ2dldFVzZXJCdG4nLCAnZ2V0UG9zdHNCdG4nLCAnZ2V0UGhvdG9zQnRuJywgJ2dldEZyaWVuZHNCdG4nLCAnY3VzdG9tQ2FsbEJ0biddOwogICAgYXBpQnV0dG9ucy5mb3JFYWNoKGlkID0+IHsKICAgICAgICBjb25zdCBidG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChpZCk7CiAgICAgICAgaWYgKGJ0bikgYnRuLmRpc2FibGVkID0gdHJ1ZTsKICAgIH0pOwogICAgCiAgICB1cGRhdGVUb2tlblN0YXR1cygnVW5rbm93bicpOwp9CgovLyBMb2dvdXQgZnVuY3Rpb24KYXN5bmMgZnVuY3Rpb24gbG9nb3V0KCkgewogICAgdHJ5IHsKICAgICAgICBhd2FpdCBheGlvcy5wb3N0KCcvYXBpL2xvZ291dCcpOwogICAgICAgIGRvY3VtZW50LmNvb2tpZSA9ICdmYl9zZXNzaW9uPTsgcGF0aD0vOyBleHBpcmVzPVRodSwgMDEgSmFuIDE5NzAgMDA6MDA6MDAgVVRDOyc7CiAgICAgICAgY3VycmVudFNlc3Npb24gPSBudWxsOwogICAgICAgIHVwZGF0ZVVJTm90QXV0aGVudGljYXRlZCgpOwogICAgICAgIGhpZGVSZXNwb25zZSgpOwogICAgICAgIGFkZFJlY2VudEFjdGl2aXR5KCdMb2dnZWQgb3V0IHN1Y2Nlc3NmdWxseScpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBjb25zb2xlLmVycm9yKCdMb2dvdXQgZXJyb3I6JywgZXJyb3IpOwogICAgfQp9CgovLyBBUEkgRnVuY3Rpb25zCmFzeW5jIGZ1bmN0aW9uIGdldFVzZXJJbmZvKCkgewogICAgc2hvd0xvYWRpbmcoJ2dldFVzZXJCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL2luZm8nKTsKICAgICAgICBkaXNwbGF5UmVzcG9uc2UocmVzcG9uc2UuZGF0YSwgJ1VzZXIgSW5mb3JtYXRpb24nKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eSgnRmV0Y2hlZCB1c2VyIGluZm9ybWF0aW9uJyk7CiAgICAgICAgaW5jcmVtZW50UmVxdWVzdENvdW50KCk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgIGhhbmRsZUFQSUVycm9yKGVycm9yLCAnRmFpbGVkIHRvIGZldGNoIHVzZXIgaW5mbycpOwogICAgfSBmaW5hbGx5IHsKICAgICAgICBoaWRlTG9hZGluZygnZ2V0VXNlckJ0bicpOwogICAgfQp9Cgphc3luYyBmdW5jdGlvbiBnZXRVc2VyUG9zdHMoKSB7CiAgICBzaG93TG9hZGluZygnZ2V0UG9zdHNCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL3Bvc3RzJyk7CiAgICAgICAgZGlzcGxheVJlc3BvbnNlKHJlc3BvbnNlLmRhdGEsICdVc2VyIFBvc3RzJyk7CiAgICAgICAgYWRkUmVjZW50QWN0aXZpdHkoJ0ZldGNoZWQgdXNlciBwb3N0cycpOwogICAgICAgIGluY3JlbWVudFJlcXVlc3RDb3VudCgpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBoYW5kbGVBUElFcnJvcihlcnJvciwgJ0ZhaWxlZCB0byBmZXRjaCBwb3N0cycpOwogICAgfSBmaW5hbGx5IHsKICAgICAgICBoaWRlTG9hZGluZygnZ2V0UG9zdHNCdG4nKTsKICAgIH0KfQoKYXN5bmMgZnVuY3Rpb24gZ2V0VXNlclBob3RvcygpIHsKICAgIHNob3dMb2FkaW5nKCdnZXRQaG90b3NCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGF4aW9zLmdldCgnL2FwaS91c2VyL3Bob3RvcycpOwogICAgICAgIGRpc3BsYXlSZXNwb25zZShyZXNwb25zZS5kYXRhLCAnVXNlciBQaG90b3MnKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eSgnRmV0Y2hlZCB1c2VyIHBob3RvcycpOwogICAgICAgIGluY3JlbWVudFJlcXVlc3RDb3VudCgpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBoYW5kbGVBUElFcnJvcihlcnJvciwgJ0ZhaWxlZCB0byBmZXRjaCBwaG90b3MnKTsKICAgIH0gZmluYWxseSB7CiAgICAgICAgaGlkZUxvYWRpbmcoJ2dldFBob3Rvc0J0bicpOwogICAgfQp9Cgphc3luYyBmdW5jdGlvbiBnZXRVc2VyRnJpZW5kcygpIHsKICAgIHNob3dMb2FkaW5nKCdnZXRGcmllbmRzQnRuJyk7CiAgICAKICAgIHRyeSB7CiAgICAgICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBheGlvcy5nZXQoJy9hcGkvdXNlci9mcmllbmRzJyk7CiAgICAgICAgZGlzcGxheVJlc3BvbnNlKHJlc3BvbnNlLmRhdGEsICdVc2VyIEZyaWVuZHMnKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eSgnRmV0Y2hlZCB1c2VyIGZyaWVuZHMnKTsKICAgICAgICBpbmNyZW1lbnRSZXF1ZXN0Q291bnQoKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgaGFuZGxlQVBJRXJyb3IoZXJyb3IsICdGYWlsZWQgdG8gZmV0Y2ggZnJpZW5kcycpOwogICAgfSBmaW5hbGx5IHsKICAgICAgICBoaWRlTG9hZGluZygnZ2V0RnJpZW5kc0J0bicpOwogICAgfQp9Cgphc3luYyBmdW5jdGlvbiBtYWtlQ3VzdG9tQ2FsbCgpIHsKICAgIGNvbnN0IGh0dHBNZXRob2QgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnaHR0cE1ldGhvZCcpLnZhbHVlOwogICAgY29uc3QgZW5kcG9pbnQgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYXBpRW5kcG9pbnQnKS52YWx1ZTsKICAgIAogICAgaWYgKCFlbmRwb2ludC50cmltKCkpIHsKICAgICAgICBhbGVydCgnUGxlYXNlIGVudGVyIGFuIEFQSSBlbmRwb2ludCcpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIAogICAgc2hvd0xvYWRpbmcoJ2N1c3RvbUNhbGxCdG4nKTsKICAgIAogICAgdHJ5IHsKICAgICAgICBsZXQgcmVzcG9uc2U7CiAgICAgICAgY29uc3QgdXJsID0gYC9hcGkvZ3JhcGgke2VuZHBvaW50fWA7CiAgICAgICAgCiAgICAgICAgaWYgKGh0dHBNZXRob2QgPT09ICdHRVQnKSB7CiAgICAgICAgICAgIHJlc3BvbnNlID0gYXdhaXQgYXhpb3MuZ2V0KHVybCk7CiAgICAgICAgfSBlbHNlIGlmIChodHRwTWV0aG9kID09PSAnUE9TVCcpIHsKICAgICAgICAgICAgcmVzcG9uc2UgPSBhd2FpdCBheGlvcy5wb3N0KHVybCwge30pOwogICAgICAgIH0KICAgICAgICAKICAgICAgICBkaXNwbGF5UmVzcG9uc2UocmVzcG9uc2UuZGF0YSwgYEN1c3RvbSBBUEkgQ2FsbDogJHtlbmRwb2ludH1gKTsKICAgICAgICBhZGRSZWNlbnRBY3Rpdml0eShgTWFkZSBjdXN0b20gJHtodHRwTWV0aG9kfSBjYWxsIHRvICR7ZW5kcG9pbnR9YCk7CiAgICAgICAgaW5jcmVtZW50UmVxdWVzdENvdW50KCk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAgIGhhbmRsZUFQSUVycm9yKGVycm9yLCBgRmFpbGVkIHRvIG1ha2UgY3VzdG9tIGNhbGwgdG8gJHtlbmRwb2ludH1gKTsKICAgIH0gZmluYWxseSB7CiAgICAgICAgaGlkZUxvYWRpbmcoJ2N1c3RvbUNhbGxCdG4nKTsKICAgIH0KfQoKLy8gVUkgSGVscGVyIEZ1bmN0aW9ucwpmdW5jdGlvbiBkaXNwbGF5UmVzcG9uc2UoZGF0YSwgdGl0bGUpIHsKICAgIGNvbnN0IHJlc3BvbnNlQXJlYSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdyZXNwb25zZUFyZWEnKTsKICAgIGNvbnN0IGFwaVJlc3BvbnNlID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ2FwaVJlc3BvbnNlJyk7CiAgICAKICAgIGlmIChyZXNwb25zZUFyZWEpIHJlc3BvbnNlQXJlYS5jbGFzc0xpc3QucmVtb3ZlKCdoaWRkZW4nKTsKICAgIGlmIChhcGlSZXNwb25zZSkgewogICAgICAgIGFwaVJlc3BvbnNlLmlubmVySFRNTCA9IGAKICAgICAgICAgICAgPGRpdiBjbGFzcz0iZmxleCBqdXN0aWZ5LWJldHdlZW4gaXRlbXMtY2VudGVyIG1iLTMiPgogICAgICAgICAgICAgICAgPGg0IGNsYXNzPSJmb250LXNlbWlib2xkIHRleHQtZ3JheS04MDAiPiR7dGl0bGV9PC9oND4KICAgICAgICAgICAgICAgIDxidXR0b24gb25jbGljaz0iaGlkZVJlc3BvbnNlKCkiIGNsYXNzPSJ0ZXh0LWdyYXktNTAwIGhvdmVyOnRleHQtZ3JheS03MDAiPgogICAgICAgICAgICAgICAgICAgIDxpIGNsYXNzPSJmYXMgZmEtdGltZXMiPjwvaT4KICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPHByZSBjbGFzcz0idGV4dC1zbSB0ZXh0LWdyYXktNzAwIHdoaXRlc3BhY2UtcHJlLXdyYXAiPiR7SlNPTi5zdHJpbmdpZnkoZGF0YSwgbnVsbCwgMil9PC9wcmU+CiAgICAgICAgYDsKICAgIH0KfQoKZnVuY3Rpb24gaGlkZVJlc3BvbnNlKCkgewogICAgY29uc3QgcmVzcG9uc2VBcmVhID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3Jlc3BvbnNlQXJlYScpOwogICAgaWYgKHJlc3BvbnNlQXJlYSkgcmVzcG9uc2VBcmVhLmNsYXNzTGlzdC5hZGQoJ2hpZGRlbicpOwp9CgpmdW5jdGlvbiBzaG93TG9hZGluZyhidXR0b25JZCkgewogICAgY29uc3QgYnRuID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoYnV0dG9uSWQpOwogICAgaWYgKGJ0bikgewogICAgICAgIGJ0bi5pbm5lckhUTUwgPSAnPHNwYW4gY2xhc3M9ImxvYWRpbmcgbXItMiI+PC9zcGFuPkxvYWRpbmcuLi4nOwogICAgICAgIGJ0bi5kaXNhYmxlZCA9IHRydWU7CiAgICB9Cn0KCmZ1bmN0aW9uIGhpZGVMb2FkaW5nKGJ1dHRvbklkKSB7CiAgICBjb25zdCBidG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChi'... 3288 more characters,
+      base64Encoded: true
+    }
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.538Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Runtime.consoleAPICalled',
+  params: {
+    type: 'error',
+    args: [ [Object] ],
+    executionContextId: 119816897,
+    timestamp: 1766594607534,
+    stackTrace: { callFrames: [Array] }
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.548Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '4',
+    url: 'node-internal:internal_inspect',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 2475,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: '5da4bbb38f98fe06d6bfca446e383f5e59009469ef9aa1e8d228972e6864bb98',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 94471,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:internal_inspect'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.551Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '5',
+    url: 'node-internal:internal_buffer',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 1802,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: '592cb26c49fa065830299af5535a911d47dc7c93be002dbdc2a00bbbf0bb6bae',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 62940,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:internal_buffer'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.553Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '8',
+    url: 'node-internal:internal_errors',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 721,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: 'e9208449ab1de6ac8a257bfdfee18e10d4bd91d23c3da948b89430884ac0bc3d',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 24773,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:internal_errors'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.560Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '6',
+    url: 'node-internal:internal_types',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 118,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: '65cc7262d944441d3188f24d27e046aa7b782eac144463a59ba551a76f3ce4c4',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 5251,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:internal_types'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.563Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '10',
+    url: 'node-internal:crypto_util',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 95,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: 'e782db88b566a35b9be61cd3053e043056ef86b913c3f51274d1ab12b1d9c5b0',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 3973,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:crypto_util'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.566Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '7',
+    url: 'node-internal:validators',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 264,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: '1d1ec32fb699dc740faf4554e6177fac0a9fa095f801e54fa2f3e3cb9410a405',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 10302,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:validators'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.568Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE {
+  method: 'Debugger.scriptParsed',
+  params: {
+    scriptId: '9',
+    url: 'node-internal:internal_utils',
+    startLine: 0,
+    startColumn: 0,
+    endLine: 328,
+    endColumn: 0,
+    executionContextId: 119816897,
+    hash: '8cad89c88f5de314f899989330780c50119237eb02066a22964507d4c66f9fd0',
+    buildId: '',
+    isLiveEdit: false,
+    sourceMapURL: '',
+    hasSourceURL: false,
+    isModule: true,
+    length: 12493,
+    stackTrace: { callFrames: [Array] },
+    scriptLanguage: 'JavaScript',
+    embedderName: 'node-internal:internal_utils'
+  }
+}
+---
+
+--- 2025-12-24T16:43:27.614Z error
+✘ [ERROR] Error: Context is not finalized. Did you forget to return a Response object or `await next()`?
+
+      at null.<anonymous> (file:///home/user/webapp/dist/_worker.js:1:13473)
+      at async jsonError (file:///home/user/webapp/node_modules/wrangler/templates/middleware/middleware-miniflare3-json-error.ts:22:10)
+      at async drainBody (file:///home/user/webapp/node_modules/wrangler/templates/middleware/middleware-ensure-req-body-drained.ts:5:10)
+      at async jsonError (file:///home/user/webapp/node_modules/wrangler/templates/middleware/middleware-miniflare3-json-error.ts:22:10)
+      at async drainBody (file:///home/user/webapp/node_modules/wrangler/templates/middleware/middleware-ensure-req-body-drained.ts:5:10)
+
+
+---
+
+--- 2025-12-24T16:43:29.524Z debug
+[InspectorProxyWorker] SEND TO RUNTIME {"method":"Runtime.getIsolateId","id":100000009}
+---
+
+--- 2025-12-24T16:43:29.525Z debug
+[InspectorProxyWorker] RUNTIME INCOMING MESSAGE { id: 100000009, result: { id: 'f1ed47bd6ff51fb' } }
+---

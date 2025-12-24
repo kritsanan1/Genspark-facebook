@@ -1,0 +1,124 @@
+/* Facebook Graph API Explorer - Custom Styles */
+
+.fb-login {
+    background-color: #1877F2;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.fb-login:hover {
+    background-color: #166FE5;
+}
+
+.api-response {
+    background: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 4px;
+}
+
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Custom scrollbar for response area */
+.api-response pre {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f1f5f9;
+}
+
+.api-response pre::-webkit-scrollbar {
+    width: 6px;
+}
+
+.api-response pre::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.api-response pre::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 3px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+    
+    .grid-cols-1-lg\:grid-cols-3 {
+        grid-template-columns: 1fr;
+    }
+    
+    .flex-col-mobile {
+        flex-direction: column;
+    }
+    
+    .text-center-mobile {
+        text-align: center;
+    }
+}
+
+/* Hover effects for cards */
+.shadow-sm {
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.shadow-sm:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Status indicators */
+.status-active {
+    background-color: #10b981;
+    color: white;
+}
+
+.status-inactive {
+    background-color: #6b7280;
+    color: white;
+}
+
+.status-error {
+    background-color: #ef4444;
+    color: white;
+}
+
+/* API endpoint styling */
+.endpoint-input {
+    font-family: 'Courier New', monospace;
+    font-size: 0.875rem;
+}
+
+/* Recent activity styling */
+.recent-activity-item {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

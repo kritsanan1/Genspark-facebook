@@ -1,0 +1,24 @@
+
+ ⛅️ wrangler 3.114.16 (update available 4.54.0)
+-----------------------------------------------
+
+✨ Compiled Worker successfully
+Your Worker and resources are simulated locally via Miniflare. For more information, see: https://developers.cloudflare.com/workers/testing/local-development.
+
+Your worker has access to the following bindings:
+- KV Namespaces:
+  - KV: your-kv-preview-id [simulated locally]
+⎔ Starting local server...
+[wrangler:inf] Ready on http://0.0.0.0:3000
+[wrangler:inf] - http://127.0.0.1:3000
+[wrangler:inf] - http://169.254.0.21:3000
+[wrangler:inf] HEAD / 200 OK (23ms)
+[wrangler:inf] GET / 200 OK (10ms)
+[wrangler:inf] GET /static/app.js 200 OK (23ms)
+⎔ Reloading local server...
+[wrangler:inf] GET /api/user/info 401 Unauthorized (13ms)
+[wrangler:inf] GET / 200 OK (6ms)
+[wrangler:inf] GET / 200 OK (5ms)
+[wrangler:inf] GET /static/app.js 200 OK (12ms)
+[wrangler:inf] GET /api/user/info 401 Unauthorized (5ms)
+[wrangler:inf] GET /favicon.ico 500 Internal Server Error (31ms)

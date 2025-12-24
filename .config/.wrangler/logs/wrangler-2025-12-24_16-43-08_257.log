@@ -1,0 +1,158 @@
+
+--- 2025-12-24T16:43:08.563Z debug
+🪵  Writing logs to "/home/user/.config/.wrangler/logs/wrangler-2025-12-24_16-43-08_257.log"
+---
+
+--- 2025-12-24T16:43:08.563Z debug
+Metrics dispatcher: Posting data {"deviceId":"6b7b4185-2ad6-4a3b-9b16-7a52bcc02230","event":"wrangler command started","timestamp":1766594588563,"properties":{"amplitude_session_id":1766594588561,"amplitude_event_id":0,"wranglerVersion":"4.52.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Thu May 29 17:08:06 CST 2025","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["ip","port"],"argsCombination":"ip, port","command":"wrangler pages dev","args":{}}}
+---
+
+--- 2025-12-24T16:43:08.574Z debug
+.env file not found at "/home/user/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:08.574Z debug
+.env file not found at "/home/user/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:08.627Z log
+
+ ⛅️ wrangler 4.52.1 (update available 4.54.0)
+─────────────────────────────────────────────
+---
+
+--- 2025-12-24T16:43:08.811Z warn
+▲ [WARNING] No compatibility_date was specified. Using today's date: 2025-12-24.
+
+  ❯❯ Add one to your Wrangler configuration file: compatibility_date = "2025-12-24", or
+  ❯❯ Pass it in your terminal: wrangler pages dev [<DIRECTORY>] --compatibility-date=2025-12-24
+  
+  See https://developers.cloudflare.com/workers/platform/compatibility-dates/ for more information.
+
+
+---
+
+--- 2025-12-24T16:43:08.813Z log
+No Functions. Shimming...
+---
+
+--- 2025-12-24T16:43:09.152Z debug
+setting config
+---
+
+--- 2025-12-24T16:43:09.153Z debug
+Updating config... undefined undefined
+---
+
+--- 2025-12-24T16:43:09.218Z debug
+local dev variables file not found at ".dev.vars". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:09.218Z debug
+.env file not found at "/home/user/.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:09.218Z debug
+.env file not found at "/home/user/.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-12-24T16:43:09.236Z debug
+Metrics dispatcher: Posting data {"deviceId":"9bd074a8-dd02-4115-92c1-f8160c8ef4aa","event":"run pages dev","timestamp":1766594589236,"properties":{"category":"Workers","wranglerVersion":"4.52.1","os":"linux:x64"}}
+---
+
+--- 2025-12-24T16:43:09.253Z debug
+Metrics dispatcher: Failed to send request: Too Many Requests
+---
+
+--- 2025-12-24T16:43:09.290Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-12-24T16:43:09.290Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-12-24T16:43:09.299Z log
+⎔ Starting local server...
+---
+
+--- 2025-12-24T16:43:09.321Z debug
+Metrics dispatcher: Failed to send request: Too Many Requests
+---
+
+--- 2025-12-24T16:43:09.395Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-12-24T16:43:09.395Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-12-24T16:43:09.773Z log
+*** Fatal uncaught kj::Exception: kj/async-io-unix.c++:945: failed: ::bind(sockfd, &addr.generic, addrlen): Address already in use; toString() = 0.0.0.0:3000
+---
+
+--- 2025-12-24T16:43:09.774Z log
+stack: /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4daa3f6 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4daa1c9 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4da892c /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1f43d95 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1f44738 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1f45081 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1f45ab6 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1eb791e /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4dda518 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4dda960 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4dd8815 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@4dd8628 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1ea1c75 /lib/x86_64-linux-gnu/libc.so.6@27249 /lib/x86_64-linux-gnu/libc.so.6@27304 /usr/lib/node_modules/wrangler/node_modules/@cloudflare/workerd-linux-64/bin/workerd@1ea1024
+---
+
+--- 2025-12-24T16:43:09.780Z debug
+Error in undefined: undefined
+ undefined
+---
+
+--- 2025-12-24T16:43:09.780Z debug
+=> Error contextual data: undefined
+---
+
+--- 2025-12-24T16:43:09.788Z debug
+Error in undefined: undefined
+ undefined
+---
+
+--- 2025-12-24T16:43:09.788Z debug
+=> Error contextual data: undefined
+---
+
+--- 2025-12-24T16:43:09.789Z debug
+Error in undefined: undefined
+ undefined
+---
+
+--- 2025-12-24T16:43:09.789Z debug
+=> Error contextual data: undefined
+---
+
+--- 2025-12-24T16:43:09.789Z debug
+Error in undefined: undefined
+ undefined
+---
+
+--- 2025-12-24T16:43:09.789Z debug
+=> Error contextual data: undefined
+---
+
+--- 2025-12-24T16:43:09.789Z log
+
+---
+
+--- 2025-12-24T16:43:09.797Z error
+✘ [ERROR] Address already in use (0.0.0.0:3000). Please check that you are not already running a server on this address or specify a different port with --port.
+
+
+---
+
+--- 2025-12-24T16:43:09.797Z debug
+Error: Address already in use (0.0.0.0:3000). Please check that you are not already running a server on this address or specify a different port with --port.
+    at exports.unstable_DevEnv.handleErrorEvent (/usr/lib/node_modules/wrangler/wrangler-dist/cli.js:281937:30)
+    at exports.unstable_DevEnv.dispatch (/usr/lib/node_modules/wrangler/wrangler-dist/cli.js:281896:18)
+    at ProxyController.emitErrorEvent (/usr/lib/node_modules/wrangler/wrangler-dist/cli.js:49325:18)
+    at ProxyController.emitErrorEvent (/usr/lib/node_modules/wrangler/wrangler-dist/cli.js:281036:15)
+    at ProxyController.reconnectInspectorProxyWorker (/usr/lib/node_modules/wrangler/wrangler-dist/cli.js:280784:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async ProxyController.sendMessageToInspectorProxyWorker (/usr/lib/node_modules/wrangler/wrangler-dist/cli.js:280852:29)
+---
+
+--- 2025-12-24T16:43:09.797Z debug
+Metrics dispatcher: Posting data {"deviceId":"9bd074a8-dd02-4115-92c1-f8160c8ef4aa","event":"wrangler command errored","timestamp":1766594589797,"properties":{"amplitude_session_id":1766594588561,"amplitude_event_id":1,"wranglerVersion":"4.52.1","osPlatform":"Linux","osVersion":"#1 SMP PREEMPT_DYNAMIC Thu May 29 17:08:06 CST 2025","nodeVersion":20,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"argsUsed":["ip","port"],"argsCombination":"ip, port","command":"wrangler pages dev","args":{},"durationMs":1265,"durationSeconds":1.265,"durationMinutes":0.021083333333333332,"errorType":"UserError"}}
+---
